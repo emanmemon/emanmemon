@@ -1,4 +1,4 @@
-୨୧ Eman Habib
+୨୧ Eman Habib Memon
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=soft&color=F7DCE8&height=190&section=header&text=eman's%20little%20corner&fontSize=35&fontColor=9E647E&animation=fadeIn&fontAlignY=50" width="100%" />
@@ -8,7 +8,7 @@
   ♡ &nbsp; coding • creating • growing &nbsp; ♡
 </p>---
 
-💌 a little about me
+🍁 a little about me
 
 name: Eman Habib
 field: Computer Science
@@ -18,7 +18,7 @@ interests:
   - Creative Projects
 currently: Learning & Building
 
-🎀 things I code with
+🕸️ things I code with
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,cpp,html,css,androidstudio,firebase,git,github&theme=light" />
@@ -38,7 +38,7 @@ currently: Learning & Building
 </p><p align="center">
   <img src="https://komarev.com/ghpvc/?username=emanmemon&style=flat-square&color=d98eaa&label=visitors" />
 </p><p align="center">
-  <i>♡ learning as I go ♡</i>
+  <i> learning as I go 🌸</i>
 </p><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=F7DCE8&height=110&section=footer" width="100%" />
 </p>
